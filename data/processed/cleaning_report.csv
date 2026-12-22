@@ -1,0 +1,26 @@
+dataset,operation,records_removed
+products,Duplicate rows removed,0
+customers,Duplicate rows removed,0
+stores,Duplicate rows removed,0
+sales,Duplicate rows removed,0
+inventory,Duplicate rows removed,0
+products,Duplicate identifiers removed,0
+customers,Duplicate identifiers removed,0
+stores,Duplicate identifiers removed,0
+sales,Duplicate identifiers removed,0
+inventory,Duplicate identifiers removed,0
+products,Rows with missing required values removed,0
+customers,Rows with missing required values removed,0
+stores,Rows with missing required values removed,0
+sales,Rows with missing required values removed,0
+inventory,Rows with missing required values removed,0
+sales,Invalid product references removed,0
+sales,Invalid customer references removed,0
+sales,Invalid store references removed,0
+inventory,Invalid product references removed,0
+inventory,Invalid store references removed,0
+sales,Invalid numeric sales records removed,0
+products,Invalid product prices removed,0
+inventory,Invalid inventory records removed,0
+sales,Invalid transaction dates removed,0
+inventory,Invalid inventory dates removed,0

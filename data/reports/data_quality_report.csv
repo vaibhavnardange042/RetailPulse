@@ -1,0 +1,27 @@
+dataset,validation_check,issue_count,status,details
+products,Missing values,0,PASS,Total missing cells: 0
+customers,Missing values,0,PASS,Total missing cells: 0
+stores,Missing values,0,PASS,Total missing cells: 0
+sales,Missing values,0,PASS,Total missing cells: 0
+inventory,Missing values,0,PASS,Total missing cells: 0
+products,Duplicate rows,0,PASS,Total duplicate rows: 0
+customers,Duplicate rows,0,PASS,Total duplicate rows: 0
+stores,Duplicate rows,0,PASS,Total duplicate rows: 0
+sales,Duplicate rows,0,PASS,Total duplicate rows: 0
+inventory,Duplicate rows,0,PASS,Total duplicate rows: 0
+products,Duplicate identifiers,0,PASS,Duplicate key combinations: 0
+customers,Duplicate identifiers,0,PASS,Duplicate key combinations: 0
+stores,Duplicate identifiers,0,PASS,Duplicate key combinations: 0
+sales,Duplicate identifiers,0,PASS,Duplicate key combinations: 0
+inventory,Duplicate identifiers,0,PASS,Duplicate key combinations: 0
+sales,Invalid product IDs,0,PASS,Product references
+sales,Invalid customer IDs,0,PASS,Customer references
+sales,Invalid store IDs,0,PASS,Store references
+inventory,Invalid product IDs,0,PASS,Product references
+inventory,Invalid store IDs,0,PASS,Store references
+sales,Invalid quantity,0,PASS,Quantity must be greater than zero
+sales,Invalid unit price,0,PASS,Unit price must be greater than zero
+sales,Invalid discount,0,PASS,Discount must be between 0 and 100
+products,Invalid product prices,0,PASS,Product cost and selling price must be positive
+inventory,Invalid stock quantity,0,PASS,Stock cannot be negative
+sales,Invalid transaction dates,0,PASS,Transaction dates must be valid

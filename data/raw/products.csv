@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_cost,selling_price,reorder_level
+P001,Laptop,Electronics,35000,55000,6
+P002,Mouse,Accessories,250,600,20
+P003,Keyboard,Accessories,500,1500,18
+P004,Monitor,Electronics,7000,15000,13
+P005,Headphones,Accessories,800,3000,13
+P006,Smartphone,Electronics,12000,30000,22
+P007,Tablet,Electronics,10000,25000,6
+P008,Printer,Electronics,5000,12000,18
+P009,Webcam,Accessories,1000,3500,9
+P010,Speaker,Accessories,1500,5000,6
+P011,Router,Networking,1200,4000,15
+P012,SSD,Storage,2000,6000,24
+P013,RAM,Components,1500,4500,19
+P014,Motherboard,Components,5000,12000,20
+P015,Graphics Card,Components,15000,45000,19
+P016,Power Bank,Accessories,700,2500,20
+P017,Smart Watch,Wearables,2000,8000,15
+P018,USB Drive,Storage,300,1200,7
+P019,External HDD,Storage,2500,6000,21
+P020,Microphone,Accessories,1200,4500,14
+P021,Gaming Chair,Furniture,5000,15000,15
+P022,Projector,Electronics,15000,35000,12
+P023,UPS,Electronics,2000,7000,8
+P024,Cooling Pad,Accessories,500,1800,23
+P025,Laptop Bag,Accessories,500,2000,20
+P026,Ethernet Cable,Networking,100,500,17
+P027,WiFi Adapter,Networking,400,1500,13
+P028,Graphics Tablet,Electronics,3000,10000,21
+P029,Docking Station,Accessories,2500,8000,15
+P030,TV,Electronics,18000,50000,13

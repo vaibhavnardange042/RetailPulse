@@ -1,0 +1,11 @@
+customer_id,customer_name,city,customer_segment,last_purchase,frequency,monetary,total_units,recency,customer_category
+C0143,Customer_0143,Hyderabad,Premium,2026-12-11,12,1069050.0,44,11.0,VIP CUSTOMER
+C0267,Customer_0267,Hyderabad,Premium,2026-12-06,10,987300.0,33,16.0,VIP CUSTOMER
+C0275,Customer_0275,Delhi,Premium,2026-12-16,14,808290.0,46,6.0,VIP CUSTOMER
+C0184,Customer_0184,Nashik,Regular,2026-11-14,14,758975.0,42,38.0,VIP CUSTOMER
+C0095,Customer_0095,Hyderabad,Regular,2026-12-04,12,749500.0,41,18.0,VIP CUSTOMER
+C0183,Customer_0183,Hyderabad,Regular,2026-12-11,11,735025.0,30,11.0,VIP CUSTOMER
+C0229,Customer_0229,Pune,Premium,2026-12-15,14,715100.0,47,7.0,VIP CUSTOMER
+C0195,Customer_0195,Bangalore,Regular,2026-12-05,14,715025.0,43,17.0,VIP CUSTOMER
+C0039,Customer_0039,Nagpur,Regular,2026-12-07,13,711700.0,46,15.0,VIP CUSTOMER
+C0067,Customer_0067,Pune,Regular,2026-12-05,13,708125.0,46,17.0,VIP CUSTOMER

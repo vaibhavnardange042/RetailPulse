@@ -1,0 +1,6 @@
+store_name,total_products,total_stock,inventory_value,low_stock_items,excess_stock_items
+Hyderabad Store,30,1472,9052800,8,11
+Mumbai Store,30,1759,9480150,2,13
+Nagpur Central,30,1424,8986100,6,11
+Nashik Store,30,1703,8185450,3,13
+Pune Store,30,1334,8326450,8,10
