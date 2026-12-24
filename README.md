@@ -284,7 +284,6 @@ The pipeline stops when a module fails and displays an execution summary.
 
 ## Future Enhancements
 
-- Interactive Streamlit dashboard.
 - SQL database integration.
 - Real-time sales and inventory ingestion.
 - Automated inventory forecasting.
